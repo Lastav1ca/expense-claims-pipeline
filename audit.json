@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "1",
+    "decision": "REJECTED",
+    "rule": "alcohol",
+    "decidedBy": "ai",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Hmelj Pub",
+      "documentNumber": "25831/2026",
+      "documentTime": "15:10",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Draft beer 0.5 l",
+          "amount": 12,
+          "category": "meal",
+          "isAlcohol": true,
+          "isPersonal": false
+        },
+        {
+          "description": "Plum brandy 0.03 l",
+          "amount": 10,
+          "category": "meal",
+          "isAlcohol": true,
+          "isPersonal": false
+        }
+      ],
+      "total": 22,
+      "nights": null,
+      "transportType": null,
+      "clientName": "Beta Ltd",
+      "purposeReason": "Lunch with client, receipt shows drinks.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "2",
+    "decision": "MANUAL_REVIEW",
+    "rule": "purchase-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "DevTools GmbH",
+      "documentNumber": "77814/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Annual license, 1 user",
+          "amount": 480,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 480,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim describes purchase of annual license for a development tool, invoice matches.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "3",
+    "decision": "APPROVED",
+    "rule": "accommodation-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Hotel Centar Lux",
+      "documentNumber": "66956/2026",
+      "documentTime": "10:30",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Single room, 1 night",
+          "amount": 110,
+          "category": "accommodation",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 110,
+      "nights": 1,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Clear: claim states conference in Belgrade, 1 night, receipt matches.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "4",
+    "decision": "APPROVED",
+    "rule": "meal-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Terasa Restaurant",
+      "documentNumber": "6904/2026",
+      "documentTime": "13:20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Grilled sea bass",
+          "amount": 40,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Seasonal salad",
+          "amount": 10,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Water 0.75 l",
+          "amount": 10,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 60,
+      "nights": null,
+      "transportType": null,
+      "clientName": "Omega Ltd",
+      "purposeReason": "Lunch with client, receipt matches description",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "5",
+    "decision": "APPROVED",
+    "rule": "services-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Sunce Hotel",
+      "documentNumber": "14246/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Conference room rental, 4 hours",
+          "amount": 150,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 150,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "The claim describes a venue for a client presentation and the invoice shows a conference room rental, matching the purpose.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "6",
+    "decision": "APPROVED",
+    "rule": "meal-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Mala Kuhinja Bistro",
+      "documentNumber": "2564/2026",
+      "documentTime": "13:05",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Vegetable pasta",
+          "amount": 14,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Greek salad",
+          "amount": 7,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Lemonade",
+          "amount": 4,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 25,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Lunch during workday, matches receipt",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "7",
+    "decision": "APPROVED",
+    "rule": "software-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Travel Tech d.o.o.",
+      "documentNumber": "39597/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "License: project management software, 1 user, 12 months",
+          "amount": 80,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 80,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim matches invoice for software license.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "8",
+    "decision": "MANUAL_REVIEW",
+    "rule": "duplicate",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Kod Lale Restaurant",
+      "documentNumber": "33311/2026",
+      "documentTime": "12:40",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Chicken soup",
+          "amount": 3.25,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Burger patty with side dish",
+          "amount": 10.69,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Apple juice",
+          "amount": 4.06,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 18,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Lunch during workday, receipt matches",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "9",
+    "decision": "REJECTED",
+    "rule": "meal-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Dunavska Terasa Restaurant",
+      "documentNumber": "58928/2026",
+      "documentTime": "14:10",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Beef steak",
+          "amount": 66,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Chocolate souffle",
+          "amount": 21,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Water 0.75 l",
+          "amount": 8,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 95,
+      "nights": null,
+      "transportType": null,
+      "clientName": "Delta Ltd",
+      "purposeReason": "Lunch with client, Delta Ltd, receipt matches",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "10",
+    "decision": "REJECTED",
+    "rule": "personal",
+    "decidedBy": "ai",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Gaming World d.o.o.",
+      "documentNumber": "98778/2026",
+      "documentTime": "18:45",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Wireless game controller",
+          "amount": 60,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": true
+        },
+        {
+          "description": "Video game, sports simulation",
+          "amount": 30,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": true
+        }
+      ],
+      "total": 90,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "The receipt items do not match the claimed purpose of a headset for online meetings.",
+      "purpose": "implausible"
+    }
+  },
+  {
+    "id": "11",
+    "decision": "MANUAL_REVIEW",
+    "rule": "purpose-unclear",
+    "decidedBy": "ai",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Plus Agency",
+      "documentNumber": "51787/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Services as agreed",
+          "amount": 60,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 60,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim description is generic and document does not specify a work activity.",
+      "purpose": "unclear"
+    }
+  },
+  {
+    "id": "12",
+    "decision": "APPROVED",
+    "rule": "equipment-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Office Market d.o.o.",
+      "documentNumber": "71575/2026",
+      "documentTime": "17:30",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Mechanical keyboard",
+          "amount": 140,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Wireless mouse",
+          "amount": 60,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 200,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Purchase of work equipment as described.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "13",
+    "decision": "REJECTED",
+    "rule": "amount-mismatch",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "AutoLinija Sever d.o.o.",
+      "documentNumber": "BUS TICKET No. 79254/2026",
+      "documentTime": "05:30",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ticket Novi Sad - Belgrade Airport, one way",
+          "amount": 10,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 10,
+      "nights": null,
+      "transportType": "public",
+      "clientName": null,
+      "purposeReason": "Description is generic and does not specify a business activity.",
+      "purpose": "unclear"
+    }
+  },
+  {
+    "id": "14",
+    "decision": "APPROVED",
+    "rule": "software-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "DesignKit Studio OÜ",
+      "documentNumber": "95558/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Icon pack license, single seat",
+          "amount": 49,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 49,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "License purchase for UI design work",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "15",
+    "decision": "MANUAL_REVIEW",
+    "rule": "credit-note",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "TechShop d.o.o.",
+      "documentNumber": "39718/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "wireless mouse",
+          "amount": -20,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": -20,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Refund for a returned mouse, matching the credit note.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "16",
+    "decision": "APPROVED",
+    "rule": "accommodation-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Hotel Alpenblick",
+      "documentNumber": "86182/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Single room, 1 night",
+          "amount": 115,
+          "category": "accommodation",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 115,
+      "nights": 1,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Accommodation for trade fair in Vienna, matches invoice",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "17",
+    "decision": "APPROVED",
+    "rule": "accommodation-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Hotel Centar Lux",
+      "documentNumber": "74145/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Single room, 1 night",
+          "amount": 110,
+          "category": "accommodation",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Dinner, hotel restaurant",
+          "amount": 20,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Parking",
+          "amount": 10,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 140,
+      "nights": 1,
+      "transportType": "other",
+      "clientName": null,
+      "purposeReason": "Clear: business trip to Belgrade with overnight stay, dinner and parking documented.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "18",
+    "decision": "MANUAL_REVIEW",
+    "rule": "purchase-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "TechShop d.o.o.",
+      "documentNumber": "97046/2026",
+      "documentTime": "15:40",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "14\" laptop, 16 GB RAM, 512 GB SSD",
+          "amount": 450,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 450,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim description and receipt match a work-related equipment purchase.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "19",
+    "decision": "APPROVED",
+    "rule": "meal-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "The Brew Café",
+      "documentNumber": "15245/2026",
+      "documentTime": "12:55",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Pasta of the day",
+          "amount": 19.8,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Still water",
+          "amount": 5,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 24.8,
+      "nights": null,
+      "transportType": null,
+      "clientName": "Muller GmbH",
+      "purposeReason": "Lunch with client, receipt matches the claim description",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "20",
+    "decision": "APPROVED",
+    "rule": "transport-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Taxi Brzi d.o.o.",
+      "documentNumber": "62586/2026",
+      "documentTime": "14:20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ride: Futoski put 87",
+          "amount": 14,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 14,
+      "nights": null,
+      "transportType": "taxi",
+      "clientName": null,
+      "purposeReason": "Taxi ride for client meeting",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "21",
+    "decision": "MANUAL_REVIEW",
+    "rule": "duplicate",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Print Studio Plus",
+      "documentNumber": "32782/2026",
+      "documentTime": "11:45",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Business card printing",
+          "amount": 40,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 40,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Business card printing for work, receipt matches claim",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "22",
+    "decision": "REJECTED",
+    "rule": "accommodation-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Canal View Hotel",
+      "documentNumber": "86910/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Room, 1 night (08.12-09.12)",
+          "amount": 150,
+          "category": "accommodation",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Room, 1 night (09.12-10.12)",
+          "amount": 150,
+          "category": "accommodation",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 300,
+      "nights": 2,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Accommodation for client meeting in Amsterdam",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "23",
+    "decision": "MANUAL_REVIEW",
+    "rule": "duplicate",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Kod Lale Restaurant",
+      "documentNumber": "33311/2026",
+      "documentTime": "12:40",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Chicken soup",
+          "amount": 3.25,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Burger patty with side dish",
+          "amount": 10.69,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Apple juice",
+          "amount": 4.06,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 18,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Lunch during workday, receipt matches",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "24",
+    "decision": "APPROVED",
+    "rule": "transport-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Airport Express Bus Kft.",
+      "documentNumber": "84028/2026",
+      "documentTime": "06:40",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Airport - City Centre, single ticket",
+          "amount": 9,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 9,
+      "nights": null,
+      "transportType": "public",
+      "clientName": null,
+      "purposeReason": "Bus ticket for business travel to city centre",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "25",
+    "decision": "MANUAL_REVIEW",
+    "rule": "duplicate",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Print Studio Plus",
+      "documentNumber": "32782/2026",
+      "documentTime": "11:45",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Business card printing",
+          "amount": 40,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 40,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Business card printing for work, receipt matches claim",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "26",
+    "decision": "APPROVED",
+    "rule": "services-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "EduPoint d.o.o.",
+      "documentNumber": "52626/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Online course: Cloud architecture fundamentals",
+          "amount": 120,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Book: Software architecture",
+          "amount": 30,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 150,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim matches invoice for an online course and a technical book, both work-related.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "27",
+    "decision": "APPROVED",
+    "rule": "services-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Rec Translation Agency",
+      "documentNumber": "54791/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Contract translation Serbian to English, per page",
+          "amount": 100,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 100,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "The claim description states a translation service for a client, and the invoice matches a translation service.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "28",
+    "decision": "REJECTED",
+    "rule": "meal-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Stari Grad Restaurant",
+      "documentNumber": "21236/2026",
+      "documentTime": "20:15",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Beef steak with vegetables",
+          "amount": 30,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Shopska salad",
+          "amount": 6,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Water 0.75 l",
+          "amount": 4,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 40,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Clear: dinner during a business trip, receipt matches claim description",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "29",
+    "decision": "MANUAL_REVIEW",
+    "rule": "purpose-unclear",
+    "decidedBy": "ai",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Mix Store",
+      "documentNumber": "29461/2026",
+      "documentTime": "19:20",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Item 1",
+          "amount": 30,
+          "category": "other",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Item 2",
+          "amount": 15,
+          "category": "other",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 45,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim description is generic and receipt items are unnamed, so business purpose cannot be determined.",
+      "purpose": "unclear"
+    }
+  },
+  {
+    "id": "30",
+    "decision": "MANUAL_REVIEW",
+    "rule": "purchase-limit",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "TechShop d.o.o.",
+      "documentNumber": "12487/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "14\" laptop, 16 GB RAM",
+          "amount": 400,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Office suite license, 1 year",
+          "amount": 100,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Installation and setup",
+          "amount": 30,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 530,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim describes equipment, license, and setup for a new colleague, matching invoice items.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "31",
+    "decision": "APPROVED",
+    "rule": "services-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Coworking Hub Ljubljana d.o.o.",
+      "documentNumber": "45995/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Day pass, 15 Dec 2026",
+          "amount": 35,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 35,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "The claim describes a coworking space usage and the invoice matches a day pass for that date.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "32",
+    "decision": "APPROVED",
+    "rule": "transport-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "AutoLinija Sever d.o.o.",
+      "documentNumber": "BUS TICKET No. 81896/2026",
+      "documentTime": "07:15",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ticket Novi Sad - Belgrade, 1",
+          "amount": 12,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 12,
+      "nights": null,
+      "transportType": "public",
+      "clientName": null,
+      "purposeReason": "Bus ticket for client meeting, matches description",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "33",
+    "decision": "MANUAL_REVIEW",
+    "rule": "night-taxi",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Taxi Brzi d.o.o.",
+      "documentNumber": "27804/2026",
+      "documentTime": "03:10",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Ride: Laze Teleckog - Liman",
+          "amount": 12,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 12,
+      "nights": null,
+      "transportType": "taxi",
+      "clientName": null,
+      "purposeReason": "Taxi ride for a business meeting, matching receipt.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "34",
+    "decision": "APPROVED",
+    "rule": "equipment-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "TechShop d.o.o.",
+      "documentNumber": "1552/2026",
+      "documentTime": "16:02",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "24\" Full HD monitor",
+          "amount": 150,
+          "category": "equipment",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 150,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Claim describes purchase of a monitor for work, receipt matches.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "35",
+    "decision": "MANUAL_REVIEW",
+    "rule": "credit-note",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "CloudNote Ltd",
+      "documentNumber": "96320/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Refund: CloudNote Pro plan",
+          "amount": -12,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": -12,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Refund for cancelled subscription plan, matches document",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "36",
+    "decision": "APPROVED",
+    "rule": "services-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Voznja Car Dealership Ltd",
+      "documentNumber": "46225/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Workshop room rental",
+          "amount": 120,
+          "category": "services",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 120,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Clear: description matches service and invoice.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "37",
+    "decision": "APPROVED",
+    "rule": "transport-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "RailConnect GmbH",
+      "documentNumber": "5935/2026",
+      "documentTime": "09:12",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Train ticket Berlin Hbf - Hamburg Hbf",
+          "amount": 59.9,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 59.9,
+      "nights": null,
+      "transportType": "public",
+      "clientName": null,
+      "purposeReason": "Clear: the claim states a client visit and the ticket matches.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "38",
+    "decision": "APPROVED",
+    "rule": "software-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "CloudNote Ltd",
+      "documentNumber": "40597/2026",
+      "documentTime": null,
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "CloudNote Pro plan, monthly",
+          "amount": 12,
+          "category": "software",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 12,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Clear: claim description matches invoice for software license.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "39",
+    "decision": "APPROVED",
+    "rule": "transport-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "GSP Linija d.o.o.",
+      "documentNumber": "47468/2026",
+      "documentTime": "08:05",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Monthly pass, December 2026",
+          "amount": 30,
+          "category": "transport",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 30,
+      "nights": null,
+      "transportType": "public",
+      "clientName": null,
+      "purposeReason": "Clear: monthly city transport pass for business use.",
+      "purpose": "clear"
+    }
+  },
+  {
+    "id": "40",
+    "decision": "APPROVED",
+    "rule": "meal-ok",
+    "decidedBy": "rule",
+    "facts": {
+      "embeddedInstructions": false,
+      "vendor": "Zlatni Klas Bakery",
+      "documentNumber": "54599/2026",
+      "documentTime": "07:50",
+      "currency": "EUR",
+      "lineItems": [
+        {
+          "description": "Cheese pastry",
+          "amount": 3,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        },
+        {
+          "description": "Yogurt 0.5 l",
+          "amount": 3,
+          "category": "meal",
+          "isAlcohol": false,
+          "isPersonal": false
+        }
+      ],
+      "total": 6,
+      "nights": null,
+      "transportType": null,
+      "clientName": null,
+      "purposeReason": "Breakfast during a business trip, matches receipt",
+      "purpose": "clear"
+    }
+  }
+]

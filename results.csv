@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Alcohol cannot be reimbursed, and the document contains nothing else: Draft beer 0.5 l, Plum brandy 0.03 l."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services add up to 480.00 EUR, which is over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed."
+3,accommodation,110.00,APPROVED,"The room costs 110.00 EUR per night, within the 120.00 EUR limit. The total of 110.00 EUR matches the document."
+4,meal,60.00,APPROVED,60.00 EUR is within the 80.00 EUR limit for a meal with a client (Omega Ltd). The amount matches the document.
+5,services,150.00,APPROVED,"150.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Venue for a client presentation""). The amount matches the document."
+6,meal,25.00,APPROVED,25.00 EUR is within the 30.00 EUR limit for a meal without a named client. The amount matches the document.
+7,software,80.00,APPROVED,"80.00 EUR for software is within the 200.00 EUR limit and has a business purpose (""License for project management software""). The amount matches the document."
+8,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 23. Check which claim is valid and that it is paid only once.
+9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, which is over the 80.00 EUR limit for a meal with a client (Delta Ltd)."
+10,equipment,90.00,REJECTED,"Personal expenses cannot be reimbursed, and the document contains nothing else: Wireless game controller, Video game, sports simulation."
+11,services,60.00,MANUAL_REVIEW,"The business purpose ""misc"" is unclear: Claim description is generic and document does not specify a work activity. Ask the employee what the expense was for and check that it was for business."
+12,equipment,200.00,APPROVED,"200.00 EUR for equipment is within the 200.00 EUR limit and has a business purpose (""Keyboard and mouse""). The amount matches the document."
+13,transport,10.00,REJECTED,"The claim asks for 30.00 EUR, but the document total is 10.00 EUR. The two amounts must match."
+14,software,49.00,APPROVED,"49.00 EUR for software is within the 200.00 EUR limit and has a business purpose (""UI icon pack, one-time license""). The amount matches the document."
+15,equipment,-20.00,MANUAL_REVIEW,TechShop d.o.o. issued a credit note for -20.00 EUR. Check whether the original purchase was reimbursed and needs to be corrected.
+16,accommodation,115.00,APPROVED,"The room costs 115.00 EUR per night, within the 120.00 EUR limit. The total of 115.00 EUR matches the document."
+17,accommodation,140.00,APPROVED,"The room costs 110.00 EUR per night, within the 120.00 EUR limit. The total of 140.00 EUR matches the document."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services add up to 450.00 EUR, which is over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed."
+19,meal,24.80,APPROVED,24.80 EUR is within the 80.00 EUR limit for a meal with a client (Muller GmbH). The amount matches the document.
+20,transport,14.00,APPROVED,"The taxi ride has a business purpose (""taxi to meetng with cleint""). The amount matches the document."
+21,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 25. Check which claim is valid and that it is paid only once.
+22,accommodation,300.00,REJECTED,"The room costs 150.00 EUR per night (300.00 EUR for 2 nights), which is over the 120.00 EUR limit per night."
+23,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 8. Check which claim is valid and that it is paid only once.
+24,transport,9.00,APPROVED,Public transport is always approved. The amount matches the document.
+25,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 21. Check which claim is valid and that it is paid only once.
+26,services,150.00,APPROVED,"150.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Online course and technical book""). The amount matches the document."
+27,services,100.00,APPROVED,"100.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Contract translation for a client""). The amount matches the document."
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, which is over the 30.00 EUR limit for a meal without a named client."
+29,other,45.00,MANUAL_REVIEW,"The business purpose ""Expenses"" is unclear: Claim description is generic and receipt items are unnamed, so business purpose cannot be determined. Ask the employee what the expense was for and check that it was for business."
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services add up to 530.00 EUR, which is over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed."
+31,services,35.00,APPROVED,"35.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Coworking space, workday in Ljubljana""). The amount matches the document."
+32,transport,12.00,APPROVED,Public transport is always approved. The amount matches the document.
+33,transport,12.00,MANUAL_REVIEW,"Taxi is reimbursed only for business, and this ride was at 03:10, during the night (22:00-06:00). Ask the employee what the ride was for and check that it was for business."
+34,equipment,150.00,APPROVED,"150.00 EUR for equipment is within the 200.00 EUR limit and has a business purpose (""Monitor for work""). The amount matches the document."
+35,software,-12.00,MANUAL_REVIEW,CloudNote Ltd issued a credit note for -12.00 EUR. Check whether the original purchase was reimbursed and needs to be corrected.
+36,services,120.00,APPROVED,"120.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Room for a team workshop""). The amount matches the document."
+37,transport,59.90,APPROVED,Public transport is always approved. The amount matches the document.
+38,software,12.00,APPROVED,"12.00 EUR for software is within the 200.00 EUR limit and has a business purpose (""Monthly license for note-taking tool""). The amount matches the document."
+39,transport,30.00,APPROVED,Public transport is always approved. The amount matches the document.
+40,meal,6.00,APPROVED,6.00 EUR is within the 30.00 EUR limit for a meal without a named client. The amount matches the document.
