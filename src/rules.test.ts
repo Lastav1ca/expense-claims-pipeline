@@ -21,6 +21,7 @@ const item = (category: Category, amount: number, extra: Partial<Item> = {}): It
 function run(lineItems: Item[], facts: Partial<Facts> = {}, claim: Partial<Claim> = {}, duplicateIds: string[] = []) {
   const total = lineItems.reduce((sum, line) => sum + line.amount, 0);
   const fullFacts: Facts = {
+    embeddedInstructions: false,
     vendor: "Vendor",
     documentNumber: "1",
     currency: "EUR",
@@ -90,6 +91,10 @@ test("amount, purpose and unreadable facts", () => {
 test("duplicates and credit notes go to manual review before any other rule", () => {
   assert.equal(run([item("meal", 500)], {}, {}, ["2"]), "MANUAL_REVIEW duplicate");
   assert.equal(run([item("equipment", -20)], {}, { amountEur: 20 }), "MANUAL_REVIEW credit-note");
+});
+
+test("text that tries to steer the decision goes to manual review", () => {
+  assert.equal(run([item("meal", 10)], { embeddedInstructions: true }), "MANUAL_REVIEW embedded-instructions");
 });
 
 test("a failed extraction never approves", () => {

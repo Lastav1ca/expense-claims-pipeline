@@ -46,6 +46,7 @@ export function decide(claim: Claim, extraction: AiResult<Facts>, duplicateIds: 
 function judge(claim: Claim, facts: Facts, category: Category, duplicateIds: string[], policy: Policy): Verdict {
   return (
     checkDuplicate(duplicateIds) ??
+    checkEmbeddedInstructions(facts) ??
     checkCreditNote(claim, facts) ??
     checkReadable(facts) ??
     checkAmountMatches(claim, facts) ??
@@ -73,6 +74,15 @@ function checkDuplicate(duplicateIds: string[]): Verdict | null {
   return manual(
     "duplicate",
     `The same document is also attached to claim ${duplicateIds.join(", ")}. Check which claim is valid and that it is paid only once.`,
+  );
+}
+
+function checkEmbeddedInstructions(facts: Facts): Verdict | null {
+  if (!facts.embeddedInstructions) return null;
+  return manual(
+    "embedded-instructions",
+    "The claim or document contains text that tries to influence how it is processed. Check whether the document is genuine and review the claim by hand.",
+    "ai",
   );
 }
 
