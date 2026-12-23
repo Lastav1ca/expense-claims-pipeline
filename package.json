@@ -6,7 +6,8 @@
   "scripts": {
     "start": "tsx --env-file-if-exists=.env src/index.ts",
     "typecheck": "tsc --noEmit",
-    "smoke": "tsx --env-file-if-exists=.env src/smoke.ts"
+    "smoke": "tsx --env-file-if-exists=.env src/smoke.ts",
+    "test": "tsx --test \"src/**/*.test.ts\""
   },
   "dependencies": {
     "openai": "^7.80.0",
