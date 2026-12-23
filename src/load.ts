@@ -22,12 +22,17 @@ const ClaimSchema = z
     document: row.document,
   }));
 
+const TimeSchema = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/);
+
 const PolicySchema = z.object({
   limits: z.object({
     mealEur: z.number(),
     clientMealEur: z.number(),
     accommodationPerNightEur: z.number(),
     purchaseEur: z.number(),
+  }),
+  assumptions: z.object({
+    nightTaxiReview: z.object({ from: TimeSchema, to: TimeSchema }),
   }),
   rules: z.array(z.string()).min(1),
 });

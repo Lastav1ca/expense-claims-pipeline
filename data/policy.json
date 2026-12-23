@@ -5,6 +5,9 @@
     "accommodationPerNightEur": 120,
     "purchaseEur": 200
   },
+  "assumptions": {
+    "nightTaxiReview": { "from": "22:00", "to": "06:00" }
+  },
   "rules": [
     "Meal: at most 30 EUR. Meal with a client: at most 80 EUR, with the client's name stated.",
     "Transport: public transport is always approved. Taxi is approved only when it is for business.",

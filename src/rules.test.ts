@@ -24,6 +24,7 @@ function run(lineItems: Item[], facts: Partial<Facts> = {}, claim: Partial<Claim
     embeddedInstructions: false,
     vendor: "Vendor",
     documentNumber: "1",
+    documentTime: null,
     currency: "EUR",
     lineItems,
     total,
@@ -72,6 +73,15 @@ test("transport", () => {
   assert.equal(run([item("transport", 10)], { transportType: "taxi" }), "APPROVED transport-ok");
   assert.equal(run([item("transport", 10)], { transportType: "taxi", purpose: "implausible" }), "MANUAL_REVIEW purpose-implausible");
   assert.equal(run([item("transport", 10)], { transportType: "other" }), "MANUAL_REVIEW not-covered");
+});
+
+test("night taxi goes to manual review, public transport at night does not", () => {
+  const ride = (documentTime: string, transportType: Facts["transportType"] = "taxi") => run([item("transport", 12)], { documentTime, transportType });
+  assert.equal(ride("03:10"), "MANUAL_REVIEW night-taxi");
+  assert.equal(ride("22:00"), "MANUAL_REVIEW night-taxi");
+  assert.equal(ride("21:59"), "APPROVED transport-ok");
+  assert.equal(ride("06:00"), "APPROVED transport-ok");
+  assert.equal(ride("03:10", "public"), "APPROVED transport-ok");
 });
 
 test("alcohol and personal items", () => {

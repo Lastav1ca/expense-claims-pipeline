@@ -10,6 +10,7 @@ const facts: Facts = {
   embeddedInstructions: false,
   vendor: "Pub",
   documentNumber: "1",
+  documentTime: null,
   currency: "EUR",
   lineItems: [{ description: "Draft beer", amount: 20, category: "meal", isAlcohol: true, isPersonal: false }],
   total: 20,
@@ -33,4 +34,9 @@ test("rejects a total that is not printed or does not match the line items", () 
   assert.equal(accepts({ lineItems: [{ ...facts.lineItems[0]!, amount: 15 }] }), false);
 });
 
-test("rejects a client name that is not in the claim", () => assert.equal(accepts({ clientName: "Omega Ltd" }), false));
+test("rejects a client name that is not in the claim or is a generic word", () => {
+  assert.equal(accepts({ clientName: "Omega Ltd" }), false);
+  assert.equal(accepts({ clientName: "client" }), false);
+});
+
+test("rejects a time that is not on the document", () => assert.equal(accepts({ documentTime: "03:10" }), false));

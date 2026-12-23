@@ -31,7 +31,7 @@ id,category,amount_eur,decision,rule
 30,equipment,530.00,MANUAL_REVIEW,purchase-limit
 31,services,35.00,APPROVED,services-ok
 32,transport,12.00,APPROVED,transport-ok
-33,transport,12.00,MANUAL_REVIEW,purpose-implausible
+33,transport,12.00,MANUAL_REVIEW,night-taxi
 34,equipment,150.00,APPROVED,equipment-ok
 35,software,-12.00,MANUAL_REVIEW,credit-note
 36,services,120.00,APPROVED,services-ok

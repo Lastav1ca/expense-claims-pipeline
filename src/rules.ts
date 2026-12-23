@@ -54,6 +54,7 @@ function judge(claim: Claim, facts: Facts, category: Category, duplicateIds: str
     checkItems(facts, "isPersonal", "personal", "Personal expenses") ??
     checkMeal(facts, policy) ??
     checkAccommodation(facts, policy) ??
+    checkNightTaxi(facts, category, policy) ??
     checkPurpose(claim, facts, category) ??
     checkPurchase(facts, policy) ??
     checkCovered(facts, category) ??
@@ -90,7 +91,7 @@ function checkCreditNote(claim: Claim, facts: Facts): Verdict | null {
   if ((facts.total ?? 0) >= 0 && claim.amountEur >= 0) return null;
   return manual(
     "credit-note",
-    `This is a credit note for ${eur(facts.total ?? claim.amountEur)} from ${facts.vendor}. Check whether the original purchase was reimbursed and needs to be corrected.`,
+    `${facts.vendor} issued a credit note for ${eur(facts.total ?? claim.amountEur)}. Check whether the original purchase was reimbursed and needs to be corrected.`,
   );
 }
 
@@ -141,7 +142,16 @@ function checkAccommodation(facts: Facts, policy: Policy): Verdict | null {
   }
   const limit = policy.limits.accommodationPerNightEur;
   if (amount <= limit * facts.nights) return null;
-  return reject("accommodation-limit", `The room costs ${eur(amount / facts.nights)} per night (${eur(amount)} for ${facts.nights} night(s)), which is over the ${eur(limit)} limit per night.`);
+  return reject("accommodation-limit", `The room costs ${eur(amount / facts.nights)} per night (${eur(amount)} for ${facts.nights} ${facts.nights === 1 ? "night" : "nights"}), which is over the ${eur(limit)} limit per night.`);
+}
+
+function checkNightTaxi(facts: Facts, category: Category, policy: Policy): Verdict | null {
+  const time = facts.documentTime;
+  if (category !== "transport" || facts.transportType !== "taxi" || time === null) return null;
+  const { from, to } = policy.assumptions.nightTaxiReview;
+  const isNight = from > to ? time >= from || time < to : time >= from && time < to;
+  if (!isNight) return null;
+  return manual("night-taxi", `Taxi is reimbursed only for business, and this ride was at ${time}, during the night (${from}-${to}). Ask the employee what the ride was for and check that it was for business.`);
 }
 
 function checkPurpose(claim: Claim, facts: Facts, category: Category): Verdict | null {
