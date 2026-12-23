@@ -1,4 +1,4 @@
-# Expense pipeline
+# expense-claims-pipeline
 
 AI pipeline that processes employee expense claims: for each PDF document it determines the category, the amount in EUR and a decision (APPROVED, REJECTED or MANUAL_REVIEW) with a short explanation.
 
