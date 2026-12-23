@@ -9,7 +9,8 @@
     "smoke": "tsx --env-file-if-exists=.env src/smoke.ts",
     "test": "tsx --test \"src/**/*.test.ts\"",
     "eval": "tsx src/eval.ts",
-    "eval:injection": "tsx --env-file-if-exists=.env src/eval-injection.ts"
+    "eval:injection": "tsx --env-file-if-exists=.env src/eval-cases.ts eval/injection.json",
+    "eval:unseen": "tsx --env-file-if-exists=.env src/eval-cases.ts eval/unseen.json"
   },
   "dependencies": {
     "openai": "^7.80.0",

@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { z } from "zod";
 import { type AiResult, askJson } from "./ai.js";
 import type { Claim, Policy } from "./load.js";
-import { toCents } from "./money.js";
+import { formatAmount, isPrinted, toCents } from "./money.js";
 
 export const CATEGORIES = ["meal", "transport", "accommodation", "equipment", "software", "services", "other"] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -71,8 +71,8 @@ const ALCOHOL_NAMES = /\b(beer|wine|brandy|cognac|vodka|whisky|whiskey|gin|rum|t
 export function factsSchemaFor(claim: Claim, documentText: string) {
   return FactsSchema.superRefine((facts, ctx) => {
     if (facts.total !== null) {
-      const printed = facts.total.toFixed(2);
-      if (![printed, printed.replace(".", ",")].some((value) => documentText.includes(value))) {
+      const printed = formatAmount(facts.total);
+      if (!isPrinted(facts.total, documentText)) {
         ctx.addIssue({ code: "custom", path: ["total"], message: `${printed} does not appear in the document` });
       }
       const sum = facts.lineItems.reduce((cents, item) => cents + toCents(item.amount), 0);
