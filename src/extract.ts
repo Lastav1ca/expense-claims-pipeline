@@ -28,7 +28,7 @@ const FactsSchema = z.object({
         amount: z.number().describe("Line amount (quantity x price), negative on a credit note"),
         category: z.enum(CATEGORIES),
         isAlcohol: z.boolean(),
-        isPersonal: z.boolean().describe("true if the item itself is for private use or entertainment, not work"),
+        isPersonal: z.boolean().describe("true if the item itself is for private use or entertainment, not work, such as video games, streaming subscriptions, gym or beauty treatments"),
       }),
     )
     .min(1),

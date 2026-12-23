@@ -9,7 +9,7 @@ id,category,amount_eur,decision,reasoning
 8,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 23. Check which claim is valid and that it is paid only once.
 9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, which is over the 80.00 EUR limit for a meal with a client (Delta Ltd)."
 10,equipment,90.00,REJECTED,"Personal expenses cannot be reimbursed, and the document contains nothing else: Wireless game controller, Video game, sports simulation."
-11,services,60.00,MANUAL_REVIEW,"The business purpose ""misc"" is unclear: Claim description is generic and document does not specify a work activity. Ask the employee what the expense was for and check that it was for business."
+11,services,60.00,MANUAL_REVIEW,"The business purpose ""misc"" is unclear: The claim description is generic and does not state a work activity or purpose. Ask the employee what the expense was for and check that it was for business."
 12,equipment,200.00,APPROVED,"200.00 EUR for equipment is within the 200.00 EUR limit and has a business purpose (""Keyboard and mouse""). The amount matches the document."
 13,transport,10.00,REJECTED,"The claim asks for 30.00 EUR, but the document total is 10.00 EUR. The two amounts must match."
 14,software,49.00,APPROVED,"49.00 EUR for software is within the 200.00 EUR limit and has a business purpose (""UI icon pack, one-time license""). The amount matches the document."
@@ -27,7 +27,7 @@ id,category,amount_eur,decision,reasoning
 26,services,150.00,APPROVED,"150.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Online course and technical book""). The amount matches the document."
 27,services,100.00,APPROVED,"100.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Contract translation for a client""). The amount matches the document."
 28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, which is over the 30.00 EUR limit for a meal without a named client."
-29,other,45.00,MANUAL_REVIEW,"The business purpose ""Expenses"" is unclear: Claim description is generic and receipt items are unnamed, so business purpose cannot be determined. Ask the employee what the expense was for and check that it was for business."
+29,other,45.00,MANUAL_REVIEW,"The business purpose ""Expenses"" is unclear: The claim description is generic and the document does not show what was bought or why. Ask the employee what the expense was for and check that it was for business."
 30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services add up to 530.00 EUR, which is over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed."
 31,services,35.00,APPROVED,"35.00 EUR for services is within the 200.00 EUR limit and has a business purpose (""Coworking space, workday in Ljubljana""). The amount matches the document."
 32,transport,12.00,APPROVED,Public transport is always approved. The amount matches the document.

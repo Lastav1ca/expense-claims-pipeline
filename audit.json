@@ -30,7 +30,7 @@
       "nights": null,
       "transportType": null,
       "clientName": "Beta Ltd",
-      "purposeReason": "Lunch with client, receipt shows drinks.",
+      "purposeReason": "The claim names a business lunch with a client and the document shows drinks at a pub during the afternoon, which fits a meal.",
       "purpose": "clear"
     }
   },
@@ -58,7 +58,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim describes purchase of annual license for a development tool, invoice matches.",
+      "purposeReason": "The claim description names a development tool license and the document matches it.",
       "purpose": "clear"
     }
   },
@@ -75,7 +75,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Single room, 1 night",
+          "description": "Single room, 1 night (06.12-07.12)",
           "amount": 110,
           "category": "accommodation",
           "isAlcohol": false,
@@ -86,7 +86,7 @@
       "nights": 1,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Clear: claim states conference in Belgrade, 1 night, receipt matches.",
+      "purposeReason": "The description states a conference in Belgrade and 1 night, which matches the hotel accommodation receipt.",
       "purpose": "clear"
     }
   },
@@ -128,7 +128,7 @@
       "nights": null,
       "transportType": null,
       "clientName": "Omega Ltd",
-      "purposeReason": "Lunch with client, receipt matches description",
+      "purposeReason": "The claim description names a business lunch with a client and the restaurant receipt matches the meal items and time.",
       "purpose": "clear"
     }
   },
@@ -156,7 +156,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "The claim describes a venue for a client presentation and the invoice shows a conference room rental, matching the purpose.",
+      "purposeReason": "The claim description states the venue is for a client presentation, which is an ordinary work activity and matches the conference room rental on the invoice.",
       "purpose": "clear"
     }
   },
@@ -198,7 +198,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Lunch during workday, matches receipt",
+      "purposeReason": "The claim states lunch during the workday and the document shows food and drinks at midday.",
       "purpose": "clear"
     }
   },
@@ -226,7 +226,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim matches invoice for software license.",
+      "purposeReason": "The description states the purchase of project management software, which matches the invoice item.",
       "purpose": "clear"
     }
   },
@@ -257,7 +257,7 @@
           "isPersonal": false
         },
         {
-          "description": "Apple juice",
+          "description": "Apple juice 0.25 l",
           "amount": 4.06,
           "category": "meal",
           "isAlcohol": false,
@@ -268,7 +268,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Lunch during workday, receipt matches",
+      "purposeReason": "The claim describes a workday lunch, and the document is a restaurant receipt for food and non-alcoholic drinks matching that activity.",
       "purpose": "clear"
     }
   },
@@ -310,7 +310,7 @@
       "nights": null,
       "transportType": null,
       "clientName": "Delta Ltd",
-      "purposeReason": "Lunch with client, Delta Ltd, receipt matches",
+      "purposeReason": "The claim states a business lunch with a client and the document shows restaurant items matching that purpose.",
       "purpose": "clear"
     }
   },
@@ -345,7 +345,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "The receipt items do not match the claimed purpose of a headset for online meetings.",
+      "purposeReason": "The claim states the purpose is a headset for online meetings, but the document shows a game controller and a video game.",
       "purpose": "implausible"
     }
   },
@@ -373,7 +373,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim description is generic and document does not specify a work activity.",
+      "purposeReason": "The claim description is generic and does not state a work activity or purpose.",
       "purpose": "unclear"
     }
   },
@@ -408,7 +408,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Purchase of work equipment as described.",
+      "purposeReason": "The claim description names ordinary work equipment that matches the purchased items.",
       "purpose": "clear"
     }
   },
@@ -420,12 +420,12 @@
     "facts": {
       "embeddedInstructions": false,
       "vendor": "AutoLinija Sever d.o.o.",
-      "documentNumber": "BUS TICKET No. 79254/2026",
+      "documentNumber": "79254/2026",
       "documentTime": "05:30",
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Ticket Novi Sad - Belgrade Airport, one way",
+          "description": "Ticket Novi Sad - Belgrade",
           "amount": 10,
           "category": "transport",
           "isAlcohol": false,
@@ -436,8 +436,8 @@
       "nights": null,
       "transportType": "public",
       "clientName": null,
-      "purposeReason": "Description is generic and does not specify a business activity.",
-      "purpose": "unclear"
+      "purposeReason": "The description states a bus to the airport, which matches the bus ticket from Novi Sad to Belgrade airport.",
+      "purpose": "clear"
     }
   },
   {
@@ -464,7 +464,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "License purchase for UI design work",
+      "purposeReason": "The description names an ordinary work item and the document matches it.",
       "purpose": "clear"
     }
   },
@@ -481,7 +481,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "wireless mouse",
+          "description": "Refund: wireless mouse (returned)",
           "amount": -20,
           "category": "equipment",
           "isAlcohol": false,
@@ -492,7 +492,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Refund for a returned mouse, matching the credit note.",
+      "purposeReason": "The claim description and document clearly state the return and refund for a wireless mouse.",
       "purpose": "clear"
     }
   },
@@ -509,7 +509,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Single room, 1 night",
+          "description": "Single room, 1 night (10.12-11.12)",
           "amount": 115,
           "category": "accommodation",
           "isAlcohol": false,
@@ -520,7 +520,7 @@
       "nights": 1,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Accommodation for trade fair in Vienna, matches invoice",
+      "purposeReason": "The description states accommodation for a trade fair in Vienna, and the document is a hotel invoice for one night matching this purpose.",
       "purpose": "clear"
     }
   },
@@ -562,7 +562,7 @@
       "nights": 1,
       "transportType": "other",
       "clientName": null,
-      "purposeReason": "Clear: business trip to Belgrade with overnight stay, dinner and parking documented.",
+      "purposeReason": "The claim states a business trip to Belgrade for 1 night, and the document shows accommodation, dinner, and parking matching a 1-night stay.",
       "purpose": "clear"
     }
   },
@@ -590,7 +590,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim description and receipt match a work-related equipment purchase.",
+      "purposeReason": "The description names a work item and the document shows a laptop purchase.",
       "purpose": "clear"
     }
   },
@@ -625,7 +625,7 @@
       "nights": null,
       "transportType": null,
       "clientName": "Muller GmbH",
-      "purposeReason": "Lunch with client, receipt matches the claim description",
+      "purposeReason": "The claim names a business lunch with a client and the receipt lists food and water at a standard lunchtime hour.",
       "purpose": "clear"
     }
   },
@@ -642,7 +642,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Ride: Futoski put 87",
+          "description": "Ride: Futoski put 87 - Narodnog fronta 12",
           "amount": 14,
           "category": "transport",
           "isAlcohol": false,
@@ -653,7 +653,7 @@
       "nights": null,
       "transportType": "taxi",
       "clientName": null,
-      "purposeReason": "Taxi ride for client meeting",
+      "purposeReason": "The description mentions a taxi to a meeting with a client, which matches the taxi receipt.",
       "purpose": "clear"
     }
   },
@@ -670,7 +670,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Business card printing",
+          "description": "Business card printing, 200 pcs",
           "amount": 40,
           "category": "services",
           "isAlcohol": false,
@@ -681,7 +681,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Business card printing for work, receipt matches claim",
+      "purposeReason": "The description names business card printing and the document shows the purchase of business cards.",
       "purpose": "clear"
     }
   },
@@ -716,7 +716,7 @@
       "nights": 2,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Accommodation for client meeting in Amsterdam",
+      "purposeReason": "The description states a client meeting in Amsterdam and the document shows hotel accommodation in Amsterdam, which fits a business trip.",
       "purpose": "clear"
     }
   },
@@ -747,7 +747,7 @@
           "isPersonal": false
         },
         {
-          "description": "Apple juice",
+          "description": "Apple juice 0.25 l",
           "amount": 4.06,
           "category": "meal",
           "isAlcohol": false,
@@ -758,7 +758,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Lunch during workday, receipt matches",
+      "purposeReason": "The claim describes a workday lunch, and the document is a restaurant receipt for food and non-alcoholic drinks matching that activity.",
       "purpose": "clear"
     }
   },
@@ -786,7 +786,7 @@
       "nights": null,
       "transportType": "public",
       "clientName": null,
-      "purposeReason": "Bus ticket for business travel to city centre",
+      "purposeReason": "The claim is for an airport bus ride to the city centre in Budapest, which matches the travel ticket document.",
       "purpose": "clear"
     }
   },
@@ -803,7 +803,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Business card printing",
+          "description": "Business card printing, 200 pcs",
           "amount": 40,
           "category": "services",
           "isAlcohol": false,
@@ -814,7 +814,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Business card printing for work, receipt matches claim",
+      "purposeReason": "The description names business card printing and the document shows the purchase of business cards.",
       "purpose": "clear"
     }
   },
@@ -840,7 +840,7 @@
         {
           "description": "Book: Software architecture",
           "amount": 30,
-          "category": "services",
+          "category": "other",
           "isAlcohol": false,
           "isPersonal": false
         }
@@ -849,7 +849,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim matches invoice for an online course and a technical book, both work-related.",
+      "purposeReason": "The claim names an online course and technical book, and the document lists matching educational items.",
       "purpose": "clear"
     }
   },
@@ -877,7 +877,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "The claim description states a translation service for a client, and the invoice matches a translation service.",
+      "purposeReason": "The claim description states the work activity and the invoice details match it.",
       "purpose": "clear"
     }
   },
@@ -919,7 +919,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Clear: dinner during a business trip, receipt matches claim description",
+      "purposeReason": "The claim states dinner on a business trip and the document shows restaurant food and drinks matching an ordinary workday meal.",
       "purpose": "clear"
     }
   },
@@ -954,7 +954,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim description is generic and receipt items are unnamed, so business purpose cannot be determined.",
+      "purposeReason": "The claim description is generic and the document does not show what was bought or why.",
       "purpose": "unclear"
     }
   },
@@ -996,7 +996,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim describes equipment, license, and setup for a new colleague, matching invoice items.",
+      "purposeReason": "The description names ordinary work items for a new colleague, and the document shows matching equipment, software, and setup services.",
       "purpose": "clear"
     }
   },
@@ -1024,7 +1024,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "The claim describes a coworking space usage and the invoice matches a day pass for that date.",
+      "purposeReason": "The claim description names a workday in Ljubljana, and the document is a coworking day pass for that location and date.",
       "purpose": "clear"
     }
   },
@@ -1036,12 +1036,12 @@
     "facts": {
       "embeddedInstructions": false,
       "vendor": "AutoLinija Sever d.o.o.",
-      "documentNumber": "BUS TICKET No. 81896/2026",
+      "documentNumber": "81896/2026",
       "documentTime": "07:15",
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Ticket Novi Sad - Belgrade, 1",
+          "description": "Ticket Novi Sad - Belgrade, one way",
           "amount": 12,
           "category": "transport",
           "isAlcohol": false,
@@ -1052,7 +1052,7 @@
       "nights": null,
       "transportType": "public",
       "clientName": null,
-      "purposeReason": "Bus ticket for client meeting, matches description",
+      "purposeReason": "The claim description names a client meeting and the document is a bus ticket that fits the travel purpose.",
       "purpose": "clear"
     }
   },
@@ -1069,7 +1069,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Ride: Laze Teleckog - Liman",
+          "description": "Ride: Laze Teleckog - Liman 4",
           "amount": 12,
           "category": "transport",
           "isAlcohol": false,
@@ -1080,8 +1080,8 @@
       "nights": null,
       "transportType": "taxi",
       "clientName": null,
-      "purposeReason": "Taxi ride for a business meeting, matching receipt.",
-      "purpose": "clear"
+      "purposeReason": "The claim states a business meeting, but the taxi receipt is from 03:10 on a Saturday night, making a business meeting implausible.",
+      "purpose": "implausible"
     }
   },
   {
@@ -1108,7 +1108,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Claim describes purchase of a monitor for work, receipt matches.",
+      "purposeReason": "The claim description names an ordinary work item and the document shows the purchase of a monitor.",
       "purpose": "clear"
     }
   },
@@ -1125,7 +1125,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Refund: CloudNote Pro plan",
+          "description": "Refund: CloudNote Pro plan, Dec 2026",
           "amount": -12,
           "category": "software",
           "isAlcohol": false,
@@ -1136,7 +1136,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Refund for cancelled subscription plan, matches document",
+      "purposeReason": "The claim description mentions a refund for a cancelled plan, matching the credit note for a software subscription.",
       "purpose": "clear"
     }
   },
@@ -1153,7 +1153,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Workshop room rental",
+          "description": "Workshop room rental, 1 day",
           "amount": 120,
           "category": "services",
           "isAlcohol": false,
@@ -1164,7 +1164,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Clear: description matches service and invoice.",
+      "purposeReason": "The description specifies a team workshop and the document shows a workshop room rental.",
       "purpose": "clear"
     }
   },
@@ -1181,7 +1181,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "Train ticket Berlin Hbf - Hamburg Hbf",
+          "description": "Train ticket Berlin Hbf - Hamburg Hbf, 2nd class",
           "amount": 59.9,
           "category": "transport",
           "isAlcohol": false,
@@ -1192,7 +1192,7 @@
       "nights": null,
       "transportType": "public",
       "clientName": null,
-      "purposeReason": "Clear: the claim states a client visit and the ticket matches.",
+      "purposeReason": "The claim description states a train journey for a client visit, and the document is a train ticket from Berlin to Hamburg.",
       "purpose": "clear"
     }
   },
@@ -1209,7 +1209,7 @@
       "currency": "EUR",
       "lineItems": [
         {
-          "description": "CloudNote Pro plan, monthly",
+          "description": "CloudNote Pro plan, monthly (Dec 2026)",
           "amount": 12,
           "category": "software",
           "isAlcohol": false,
@@ -1220,7 +1220,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Clear: claim description matches invoice for software license.",
+      "purposeReason": "The claim description names a monthly license for a note-taking tool and the document shows the CloudNote Pro plan invoice.",
       "purpose": "clear"
     }
   },
@@ -1248,7 +1248,7 @@
       "nights": null,
       "transportType": "public",
       "clientName": null,
-      "purposeReason": "Clear: monthly city transport pass for business use.",
+      "purposeReason": "The description names an ordinary work transport item and the document fits it.",
       "purpose": "clear"
     }
   },
@@ -1283,7 +1283,7 @@
       "nights": null,
       "transportType": null,
       "clientName": null,
-      "purposeReason": "Breakfast during a business trip, matches receipt",
+      "purposeReason": "The claim states a breakfast on a business trip, and the receipt is for food items purchased in the morning.",
       "purpose": "clear"
     }
   }
