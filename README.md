@@ -6,11 +6,11 @@ AI pipeline that processes employee expense claims: for each PDF document it det
 - **Code decides.** Limits, amount matching, duplicates and credit notes are written as plain rules with tests and are outside of the models decision making,  so the same facts will always give the same decision.
 - **Proven violation → `REJECTED`. Anything unclear → `MANUAL_REVIEW`.** 
 - An AI failure can **never** lead to an approval.
-- **Result:** 40/40 claims match my expected outcomes (39/40 in the first full run).
+- **Result:** 40/40 claims match my expected outcomes, and 8/8 extra cases outside the assignment.
 
 ## How to run
 
-Requires Node.js 22.9+ and an API key for an OpenAI-compatible provider. **I used Groq as the provider during development.**
+Requires Node.js 22.9+ and an API key for an OpenAI-compatible provider. **The committed results were produced with Google Gemini.**
 
 ```bash
 npm install
@@ -29,12 +29,13 @@ Set `LLM_API_KEY` in `.env`, then:
 | `npm run smoke`          | A call to the model to check if the key works.                  |
 | `npm run eval:unseen`    | Runs eight extra cases that are not part of the assignment.     |
 
-A full run takes about 8 minutes because of the default pacing of 5 requests per minute.
+A full run takes about 4 minutes because of the default pacing of 12 requests per minute.
 
 ## AI model and why
 
-I used `openai/gpt-oss-20b` on Groq. It is free, supports JSON output, and provides enough tokens for short documents like this. 
-.env.example has been configured for a Groq LLM Base URL and Model. Using another provider requires changing the .env. **The solution has only been tested using Groq**.
+I used `gemini-flash-lite-latest` on Google Gemini. It is free, supports JSON output, and allows about 500 requests per day.
+I started with `openai/gpt-oss-20b` on Groq, but its free tier allowed only 100 requests per day, about two full runs. 
+Using another provider only requires changing the .env. 
 
 ## How the pipeline arrives at its results
 
@@ -85,8 +86,8 @@ Both go to review as code cannot know which one is valid.
 **Hotel bill with dinner and parking (claim 17)**
 Limits apply to each part, so the room is 110 EUR per night.
 
-**Private subscriptions (not fixed on purpose)**
-An extra test case showed that a Netflix subscription described as "Software subscription" is approved. A longer prompt fixed that case, but I reached the daily API limit before I could re-check all 40 claims, so I kept the tested version.
+**Private subscriptions**
+An extra test case showed that a Netflix subscription described as "Software subscription" was approved. I made the prompt more specific about private items, then re-ran all 40 claims to check that nothing else changed.
 
 ## Rate limits and failure handling
 
@@ -95,7 +96,6 @@ An extra test case showed that a Netflix subscription described as "Software sub
 - **Invalid answer:** one more attempt will be made, with the validation error included. If there still isn't an answer, or the PDF is unreadable - the claim automatically goes to `MANUAL_REVIEW` and the run continues.
 - **Missing or rejected API key:** the run stops before overwriting `results.csv`.
 - **Interrupted run:** valid answers are cached in `.cache/`, so the next run calls the model only for the rest.
-- Groq's free tier only allowed 100 requests per day, which is about two full runs.
 
 **Prompt injection handling:** in the first test, a note in a receipt made the model mark beer as not alcohol, and the claim was approved. Now the model must report such text, which sends the claim to a person, and code checks alcohol names itself.
 
@@ -106,7 +106,7 @@ An extra test case showed that a Netflix subscription described as "Software sub
 - The night window also sends valid rides, such as one to an early flight, to review.
 - A wrong but plausible fact, such as the number of nights, can pass validation.
 - The injection defence can only cover known patterns, not every attack possible.
-- On eight extra cases the first result was 5/8. I then fixed amounts written as 1,200.00. Two known misses remain: a private subscription is approved, and a valid three-night stay goes to manual review.
+- The first result on the eight extra cases was 5/8, with Groq. After two fixes and the change to Gemini it is 8/8. 
 
 ## What I would improve with more time
 
